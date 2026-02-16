@@ -1,0 +1,2 @@
+# .github
+Aduna Global Opensource
